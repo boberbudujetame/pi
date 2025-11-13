@@ -1,0 +1,12 @@
+#zadanie 1
+mkdir -p out/
+mkdir -p work/notes/
+
+grep -Ei 'ERROR' data/logs/system.log > out/warn_err.txt
+grep -Ei 'WARN' data/logs/system.log >> out/warn_err.txt
+
+#zadanie 2
+
+tr -cs '[:alnum:]' '\n' < data/lorem.txt | sort | uniq -c | sort -nr | head -10 > out/top_words_lorem.txt
+
+
